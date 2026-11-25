@@ -4,7 +4,7 @@ model_instances:
   - id: PBK_Cd
     label: SBML
     model_path: ./model/pbk_cd_gastellu_2026_revised.sbml
-    param_file: './model/pbk_cd_gastellu_2026_revised.params.csv'
+    param_file: './parametrisations/pbk_cd_gastellu_2026_revised.params.csv'
     target_mappings:
       VBlood: 'vb'
       BW: 'wbw'
