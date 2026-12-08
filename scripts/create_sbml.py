@@ -20,7 +20,7 @@ from sbmlpbkutils import PbkModelValidator
 from sbmlpbkutils import PbkModelAnnotator
 
 MODELS_PATH = './model/'
-CITATION_FILE = None
+CITATION_FILE = 'CITATION.cff'
 
 def create_file_logger(logfile: str) -> logging.Logger:
     logger = logging.getLogger(uuid.uuid4().hex)

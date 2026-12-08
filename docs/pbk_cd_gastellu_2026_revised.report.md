@@ -2,7 +2,14 @@
 
 ## Creators
 
-*not specified*
+| first-name   | last-name     | affiliation                                                                         | email   |
+|:-------------|:--------------|:------------------------------------------------------------------------------------|:--------|
+| Carolina     | Vogs          | Department of Animal Biosciences, Swedish University of Agricultural Science (SLU)  |         |
+| Jordi        | Minnema       | Dutch National Institute for Public Health and the Environment (RIVM)               |         |
+| Clément      | Blassiau      | Environmental and Occupational Health and Safety (ANSES)                            |         |
+| Aude         | Ratier        | INERIS, Unit of New Approaches and models for Human Health and Environmental Safety |         |
+| Thomas       | Gastellu      | Oniris, INRAE, LABERCA                                                              |         |
+| Johannes     | Kruisselbrink | Wageningen University & Research                                                    |         |
 
 ## Overview
 
@@ -172,7 +179,7 @@
 | k16                         | kinetic constant rate RBC-> MT pool                                                        | /d            | *not specified*                            |
 | k17                         | fraction of MT-bound Cd removal to kidney                                                  | dimensionless | *not specified*                            |
 | k18                         | kinetic constant rate kidney -> plasma                                                     | /d            | *not specified*                            |
-| k19                         | urine elimination rate constant                                                            | /d            | *not specified*                            |
+| k19                         | urine elimination rate constant                                                            | /d            | http://purl.obolibrary.org/obo/PBPKO_00520 |
 | k21                         | age-dependent increase in kidney-to-urine elimination after age 30                         | /y            | *not specified*                            |
 | k20                         | fraction of PLASMA + META Cd amounts to calculated whole-blood Cd                          | dimensionless | *not specified*                            |
 | AgeInit                     | age of the individual at start of simulation                                               | y             | *not specified*                            |
@@ -212,7 +219,7 @@
 | uptakePlasma_Lung           | lung contribution to plasma uptake flux                                                    | ug/d          | *not specified*                            |
 | uptakePlasma_GI             | GI contribution to plasma uptake flux                                                      | ug/d          | *not specified*                            |
 | BLOOD                       | amount in whole blood                                                                      | ug            | http://purl.obolibrary.org/obo/PBPKO_00623 |
-| CBLOOD                      | concentration in whole blood                                                               | ug/L          | *not specified*                            |
+| CBLOOD                      | concentration in whole blood                                                               | ug/L          | http://purl.obolibrary.org/obo/PBPKO_00301 |
 | ur                          | urinary clearance rate                                                                     | ug/d          | http://purl.obolibrary.org/obo/PBPKO_00232 |
 | ucdcr                       | urinary concentration normalized to creatinine (ug/g creatine)                             | ug/g          | http://purl.obolibrary.org/obo/PBPKO_00302 |
 

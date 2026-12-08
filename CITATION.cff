@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: FAIR reimplementation of the cadmium PBK model of Gastellu et al. (2026)
+message: If you use this model, please cite it using the metadata from this file.
+type: software
+authors:
+  - family-names: Vogs
+    given-names: Carolina
+    orcid: 'https://orcid.org/0000-0002-6705-835X'
+    affiliation: 'Department of Animal Biosciences, Swedish University of Agricultural Science (SLU)'
+  - family-names: Minnema
+    given-names: Jordi
+    orcid: 'https://orcid.org/0000-0002-1847-4218'
+    affiliation: 'Dutch National Institute for Public Health and the Environment (RIVM)'
+  - family-names: Blassiau
+    given-names: Clément
+    orcid: 'https://orcid.org/0000-0003-3340-168X'
+    affiliation: 'Environmental and Occupational Health and Safety (ANSES)'
+  - family-names: Ratier
+    given-names: Aude
+    orcid: 'https://orcid.org/0000-0001-8893-1587'
+    affiliation: 'INERIS, Unit of New Approaches and models for Human Health and Environmental Safety'
+  - family-names: Gastellu
+    given-names: Thomas
+    orcid: 'https://orcid.org/0009-0002-5315-7047'
+    affiliation: Oniris, INRAE, LABERCA
+  - family-names: Kruisselbrink
+    given-names: Johannes
+    affiliation: 'Wageningen University & Research'
+    orcid: 'https://orcid.org/0000-0003-1673-5725'
+repository-code: 'https://github.com/fair-pbk/pbk-pfas-westerhout-2024'
+abstract: >-
+  Revised FAIR reimplementation of the cadmium PBK model developed by Gastellu et al. (2026).
+keywords:
+  - SBML
+  - Antimony
+  - PBK
+  - Cadmium
+  - Cd
+  - FAIR
+license: EUPL-1.2
+version: 1.0.0
