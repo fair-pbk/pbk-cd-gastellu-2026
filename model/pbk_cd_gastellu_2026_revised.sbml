@@ -36,6 +36,13 @@
               </rdf:li>
               <rdf:li rdf:parseType="Resource">
                 <vCard4:hasName rdf:parseType="Resource">
+                  <vCard4:family-name>Darney</vCard4:family-name>
+                  <vCard4:given-name>Keyvin</vCard4:given-name>
+                </vCard4:hasName>
+                <vCard4:organization-name>Environmental and Occupational Health and Safety (ANSES)</vCard4:organization-name>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard4:hasName rdf:parseType="Resource">
                   <vCard4:family-name>Gastellu</vCard4:family-name>
                   <vCard4:given-name>Thomas</vCard4:given-name>
                 </vCard4:hasName>
